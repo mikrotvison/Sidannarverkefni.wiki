@@ -1,5 +1,3 @@
-Klasar -> stórt -> pascal
-breytur -> kamel
 ### Class names and function names
 #### Use upper case letters as word separators, lower case for the rest of a word
 #### First character in a name is **upper case**
