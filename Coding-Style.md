@@ -13,6 +13,11 @@ ThisIsMyFunction();<br/>
 * Example<br/>
 thisIsMyVariable<br/>
 
+### Constant names
+#### All uppercase
+* Example<br/>
+public static final int SIZE = 3;<br/>
+
 ### Spaces
 #### Spaces around operators
 * Example<br/>
